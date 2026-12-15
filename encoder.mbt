@@ -136,7 +136,7 @@ pub fn Encoder::write_bytes(
   match self.ensure_capacity(bytes.length()) {
     Err(error) => Err(error)
     Ok(_) => {
-      self.buffer.write_bytes(bytes)
+      self.buffer.write_bytesview(bytes)
       Ok(())
     }
   }
